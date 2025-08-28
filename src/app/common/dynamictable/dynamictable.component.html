@@ -1,0 +1,28 @@
+<div class="table-container">
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th *ngFor="let column of columns" [style.width]="column.width">
+                    {{ column.header }}
+                </th>
+                <th *ngIf="showActions">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let row of data">
+                <td *ngFor="let column of columns">
+                    {{ getColumnValue(row, column.field) }}
+                </td>
+                <td *ngIf="showActions">
+                    <button 
+                        *ngFor="let action of actions" 
+                        class="btn btn-sm me-1"
+                        [class]="action.class"
+                        (click)="onAction(action.name, row)">
+                        {{ action.label }}
+                    </button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

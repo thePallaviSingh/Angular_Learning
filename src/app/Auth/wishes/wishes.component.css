@@ -1,0 +1,501 @@
+
+.birthday-celebration-container {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57, #ff9ff3);
+  background-size: 400% 400%;
+  animation: gradient-shift 8s ease infinite;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.birthday-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Confetti Animation */
+.confetti-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.confetti {
+  position: absolute;
+  font-size: 2rem;
+  animation: confetti-fall linear infinite;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.confetti-1 { left: 10%; animation-duration: 4s; animation-delay: 0s; }
+.confetti-2 { left: 20%; animation-duration: 5s; animation-delay: 1s; }
+.confetti-3 { left: 30%; animation-duration: 3s; animation-delay: 2s; }
+.confetti-4 { left: 40%; animation-duration: 6s; animation-delay: 0.5s; }
+.confetti-5 { left: 50%; animation-duration: 4.5s; animation-delay: 1.5s; }
+.confetti-6 { left: 60%; animation-duration: 5.5s; animation-delay: 2.5s; }
+.confetti-7 { left: 70%; animation-duration: 3.5s; animation-delay: 3s; }
+.confetti-8 { left: 80%; animation-duration: 4.8s; animation-delay: 0.8s; }
+.confetti-9 { left: 90%; animation-duration: 5.2s; animation-delay: 1.8s; }
+.confetti-10 { left: 15%; animation-duration: 4.2s; animation-delay: 2.8s; }
+.confetti-11 { left: 25%; animation-duration: 5.8s; animation-delay: 0.3s; }
+.confetti-12 { left: 35%; animation-duration: 3.8s; animation-delay: 1.3s; }
+.confetti-13 { left: 45%; animation-duration: 4.7s; animation-delay: 2.3s; }
+.confetti-14 { left: 55%; animation-duration: 5.3s; animation-delay: 0.7s; }
+.confetti-15 { left: 75%; animation-duration: 4.3s; animation-delay: 1.7s; }
+
+/* Floating Balloons */
+.balloons-container {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.balloon {
+  position: absolute;
+  font-size: 3rem;
+  animation: balloon-float 6s ease-in-out infinite;
+}
+
+@keyframes balloon-float {
+  0%, 100% { transform: translateY(20px) rotate(-5deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.balloon-red { left: 5%; bottom: 10%; color: #ff6b6b; animation-delay: 0s; }
+.balloon-blue { left: 20%; bottom: 15%; color: #45b7d1; animation-delay: 1s; }
+.balloon-yellow { left: 75%; bottom: 20%; color: #feca57; animation-delay: 2s; }
+.balloon-green { left: 85%; bottom: 10%; color: #96ceb4; animation-delay: 3s; }
+.balloon-purple { left: 90%; bottom: 25%; color: #ff9ff3; animation-delay: 4s; }
+
+/* Birthday Cake */
+.cake-container {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.birthday-cake {
+  font-size: 4rem;
+  animation: cake-bounce 2s ease-in-out infinite;
+}
+
+@keyframes cake-bounce {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.1) rotate(5deg); }
+}
+
+.candle-flame {
+  position: absolute;
+  font-size: 1.5rem;
+  animation: flame-flicker 1s ease-in-out infinite alternate;
+}
+
+@keyframes flame-flicker {
+  0% { opacity: 0.8; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.2); }
+}
+
+.candle-1 { top: -30px; left: 10px; animation-delay: 0s; }
+.candle-2 { top: -35px; left: 25px; animation-delay: 0.3s; }
+.candle-3 { top: -30px; left: 40px; animation-delay: 0.6s; }
+
+/* Fireworks */
+.fireworks-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.firework {
+  position: absolute;
+  font-size: 2.5rem;
+  animation: firework-burst 3s ease-out infinite;
+}
+
+@keyframes firework-burst {
+  0% { transform: scale(0) rotate(0deg); opacity: 0; }
+  20% { transform: scale(1.2) rotate(90deg); opacity: 1; }
+  80% { transform: scale(1.5) rotate(270deg); opacity: 1; }
+  100% { transform: scale(0) rotate(360deg); opacity: 0; }
+}
+
+.firework-1 { top: 10%; left: 20%; animation-delay: 0s; }
+.firework-2 { top: 20%; left: 80%; animation-delay: 1s; }
+.firework-3 { top: 30%; left: 10%; animation-delay: 2s; }
+.firework-4 { top: 15%; left: 90%; animation-delay: 1.5s; }
+
+/* Floating Gifts */
+.gifts-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.gift {
+  position: absolute;
+  font-size: 2rem;
+  animation: gift-float 8s ease-in-out infinite;
+}
+
+@keyframes gift-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-30px) rotate(10deg); }
+  50% { transform: translateY(-60px) rotate(-5deg); }
+  75% { transform: translateY(-30px) rotate(15deg); }
+}
+
+.gift-1 { top: 60%; left: 10%; animation-delay: 0s; }
+.gift-2 { top: 40%; left: 85%; animation-delay: 2s; }
+.gift-3 { top: 70%; left: 80%; animation-delay: 4s; }
+
+/* Beer Bottles & Party Drinks */
+.beer-bottles-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.beer-bottle {
+  position: absolute;
+  font-size: 2.5rem;
+  animation: beer-sway 4s ease-in-out infinite;
+}
+
+@keyframes beer-sway {
+  0%, 100% { transform: translateX(0) rotate(0deg) scale(1); }
+  25% { transform: translateX(10px) rotate(5deg) scale(1.1); }
+  50% { transform: translateX(-5px) rotate(-3deg) scale(0.95); }
+  75% { transform: translateX(8px) rotate(8deg) scale(1.05); }
+}
+
+.beer-1 { top: 20%; left: 15%; animation-delay: 0s; }
+.beer-2 { top: 35%; left: 25%; animation-delay: 1s; }
+.beer-3 { top: 50%; left: 5%; animation-delay: 2s; }
+.beer-4 { top: 25%; left: 75%; animation-delay: 0.5s; }
+.beer-5 { top: 45%; left: 90%; animation-delay: 1.5s; }
+.beer-6 { top: 65%; left: 70%; animation-delay: 2.5s; }
+.beer-7 { top: 80%; left: 20%; animation-delay: 3s; }
+.beer-8 { top: 15%; left: 50%; animation-delay: 3.5s; }
+
+/* Funny Party Characters */
+.party-characters-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.party-char {
+  position: absolute;
+  font-size: 3rem;
+  animation: character-dance 3s ease-in-out infinite;
+}
+
+@keyframes character-dance {
+  0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+  20% { transform: translateY(-20px) rotate(10deg) scale(1.2); }
+  40% { transform: translateY(-10px) rotate(-5deg) scale(0.9); }
+  60% { transform: translateY(-25px) rotate(15deg) scale(1.1); }
+  80% { transform: translateY(-5px) rotate(-10deg) scale(0.95); }
+}
+
+.char-1 { top: 30%; left: 8%; animation-delay: 0s; }
+.char-2 { top: 45%; left: 18%; animation-delay: 0.5s; }
+.char-3 { top: 60%; left: 12%; animation-delay: 1s; }
+.char-4 { top: 25%; left: 82%; animation-delay: 1.5s; }
+.char-5 { top: 55%; left: 88%; animation-delay: 2s; }
+.char-6 { top: 75%; left: 85%; animation-delay: 2.5s; }
+.char-7 { top: 40%; left: 45%; animation-delay: 3s; }
+.char-8 { top: 20%; left: 60%; animation-delay: 0.8s; }
+
+/* Dancing Pizza & Fun Food */
+.party-food-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.party-food {
+  position: absolute;
+  font-size: 2rem;
+  animation: food-spin 5s linear infinite;
+}
+
+@keyframes food-spin {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(90deg) scale(1.2); }
+  50% { transform: rotate(180deg) scale(0.8); }
+  75% { transform: rotate(270deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.food-1 { top: 15%; left: 35%; animation-delay: 0s; }
+.food-2 { top: 25%; left: 65%; animation-delay: 1s; }
+.food-3 { top: 70%; left: 30%; animation-delay: 2s; }
+.food-4 { top: 80%; left: 60%; animation-delay: 3s; }
+.food-5 { top: 85%; left: 40%; animation-delay: 4s; }
+.food-6 { top: 55%; left: 25%; animation-delay: 2.5s; }
+
+/* Funny Speech Bubbles */
+.speech-bubbles-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.speech-bubble {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+  animation: bubble-pop 4s ease-in-out infinite;
+  border: 2px solid #ff6b6b;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.speech-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 20px;
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-top-color: #ff6b6b;
+}
+
+@keyframes bubble-pop {
+  0%, 100% { opacity: 0; transform: scale(0.5) translateY(20px); }
+  10%, 90% { opacity: 1; transform: scale(1) translateY(0); }
+  50% { transform: scale(1.1) translateY(-5px); }
+}
+
+.bubble-1 { top: 25%; left: 20%; animation-delay: 0s; }
+.bubble-2 { top: 35%; left: 70%; animation-delay: 2s; }
+.bubble-3 { top: 65%; left: 15%; animation-delay: 4s; }
+.bubble-4 { top: 50%; left: 80%; animation-delay: 6s; }
+
+/* Disco Ball & Party Lights */
+.disco-container {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.disco-ball {
+  font-size: 3rem;
+  animation: disco-spin 3s linear infinite;
+}
+
+@keyframes disco-spin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.2); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.party-light {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  animation: light-flash 1.5s ease-in-out infinite;
+}
+
+@keyframes light-flash {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.light-1 { top: -30px; left: -40px; background: #ff6b6b; animation-delay: 0s; }
+.light-2 { top: -30px; right: -40px; background: #4ecdc4; animation-delay: 0.3s; }
+.light-3 { bottom: -30px; left: -40px; background: #feca57; animation-delay: 0.6s; }
+.light-4 { bottom: -30px; right: -40px; background: #ff9ff3; animation-delay: 0.9s; }
+
+/* Flying Party Hats */
+.party-hats-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.party-hat {
+  position: absolute;
+  font-size: 2rem;
+  animation: hat-fly 6s ease-in-out infinite;
+}
+
+@keyframes hat-fly {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  20% { transform: translateY(-40px) rotate(45deg); }
+  40% { transform: translateY(-20px) rotate(-30deg); }
+  60% { transform: translateY(-50px) rotate(60deg); }
+  80% { transform: translateY(-10px) rotate(-15deg); }
+}
+
+.hat-1 { top: 35%; left: 40%; animation-delay: 0s; }
+.hat-2 { top: 55%; left: 60%; animation-delay: 2s; }
+.hat-3 { top: 75%; left: 50%; animation-delay: 4s; }
+.hat-4 { top: 65%; left: 35%; animation-delay: 1s; }
+
+/* Party Streamers */
+.streamers-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.streamer {
+  position: absolute;
+  width: 200px;
+  height: 10px;
+  border-radius: 5px;
+  animation: streamer-wave 4s ease-in-out infinite;
+}
+
+@keyframes streamer-wave {
+  0%, 100% { transform: rotate(0deg) scaleX(1); }
+  50% { transform: rotate(10deg) scaleX(1.2); }
+}
+
+.streamer-1 { top: 5%; left: 15%; background: linear-gradient(45deg, #ff6b6b, #feca57); animation-delay: 0s; }
+.streamer-2 { top: 8%; right: 20%; background: linear-gradient(45deg, #4ecdc4, #45b7d1); animation-delay: 1s; }
+.streamer-3 { top: 12%; left: 60%; background: linear-gradient(45deg, #96ceb4, #ff9ff3); animation-delay: 2s; }
+.streamer-4 { top: 15%; right: 50%; background: linear-gradient(45deg, #feca57, #ff6b6b); animation-delay: 3s; }
+
+/* Main Birthday Card Styles */
+.birthday-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 3rem;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  max-width: 600px;
+  z-index: 10;
+  animation: card-glow 3s ease-in-out infinite;
+}
+
+@keyframes card-glow {
+  0%, 100% { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2), 0 0 20px rgba(255, 255, 255, 0.3); }
+  50% { box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3), 0 0 30px rgba(255, 255, 255, 0.5); }
+}
+
+.card-sparkle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 1.5rem;
+  animation: sparkle-twinkle 2s ease-in-out infinite;
+}
+
+@keyframes sparkle-twinkle {
+  0%, 100% { opacity: 0.5; transform: scale(1) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.3) rotate(180deg); }
+}
+
+.birthday-card h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% 200%;
+  animation: text-gradient 3s ease infinite;
+}
+
+@keyframes text-gradient {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.birthday-card p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.celebration-icons {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.icon-dance {
+  font-size: 2rem;
+  animation: icon-dance 2s ease-in-out infinite;
+}
+
+@keyframes icon-dance {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-10px) rotate(10deg); }
+  50% { transform: translateY(-5px) rotate(-5deg); }
+  75% { transform: translateY(-15px) rotate(15deg); }
+}
+
+.icon-dance:nth-child(1) { animation-delay: 0s; }
+.icon-dance:nth-child(2) { animation-delay: 0.5s; }
+.icon-dance:nth-child(3) { animation-delay: 1s; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .birthday-card {
+    margin: 1rem;
+    padding: 2rem;
+  }
+  
+  .birthday-card h1 {
+    font-size: 2rem;
+  }
+  
+  .confetti, .balloon, .gift, .beer-bottle, .party-char, .party-food {
+    font-size: 1.5rem;
+  }
+  
+  .speech-bubble {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+}

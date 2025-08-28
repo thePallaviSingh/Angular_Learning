@@ -1,0 +1,39 @@
+<div class="min-h-screen bg-gray-100 flex">
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-white shadow-md hidden md:flex flex-col">
+    <div class="p-6 text-2xl font-bold text-blue-600 border-b">MyAdmin</div>
+    <nav class="flex-1 p-4 space-y-2">
+      <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-700 rounded hover:bg-blue-50">
+        <span>🏠</span> Dashboard
+      </a>
+      <div class="relative group">
+        <a  class="flex items-center gap-3 px-4 py-2 text-gray-700 rounded hover:bg-blue-50 w-full">
+          <span>📊</span> Category
+          <span class="ml-auto">▼</span>
+        </a>
+        <!-- Dropdown for Category -->
+        <div class="absolute left-0 mt-2 w-56 bg-white border border-blue-100 rounded shadow-lg z-20 hidden group-hover:block">
+          <a [routerLink]="['/page/add-category']" class="block px-4 py-2 text-gray-700 hover:bg-blue-50">Add Category</a>
+          <a [routerLink]="['/page/category-list']" class="block px-4 py-2 text-gray-700 hover:bg-blue-50">Category List</a>
+          <a [routerLink]="['/page/category-report']" class="block px-4 py-2 text-gray-700 hover:bg-blue-50">Category Report</a>
+        </div>
+      
+      </div>
+    <div class="relative group">
+        <a  class="flex items-center gap-3 px-4 py-2 text-gray-700 rounded hover:bg-blue-50 w-full">
+          <span>📊</span> User
+          <span class="ml-auto">▼</span>
+        </a>
+        <!-- Dropdown for User -->
+        <div class="absolute left-0 mt-2 w-56 bg-white border border-blue-100 rounded shadow-lg z-20 hidden group-hover:block">
+          <a [routerLink]="['/page/user-list']" class="block px-4 py-2 text-gray-700 hover:bg-blue-50">User List</a>
+        </div>
+      
+      </div>
+      <a href="#" class="flex items-center gap-3 px-4 py-2 text-gray-700 rounded hover:bg-blue-50">
+        <span>⚙️</span> Settings
+      </a>
+    </nav>
+  </aside>
+

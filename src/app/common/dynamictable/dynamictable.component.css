@@ -1,0 +1,111 @@
+.table-container {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f3f4f6 100%);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(59, 130, 246, 0.12);
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: rgba(255,255,255,0.85);
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(59,130,246,0.08);
+  overflow: hidden;
+}
+
+.table th, .table td {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  font-size: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table th {
+  background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #6366f1;
+}
+
+.table-striped tbody tr:nth-child(odd) {
+  background: rgba(59,130,246,0.05);
+}
+
+.table-striped tbody tr:nth-child(even) {
+  background: rgba(99,102,241,0.04);
+}
+
+.table tbody tr {
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.table tbody tr:hover {
+  background: linear-gradient(90deg, #e0e7ff 0%, #f3f4f6 100%);
+  box-shadow: 0 2px 12px rgba(59,130,246,0.10);
+}
+
+.table td {
+  color: #374151;
+  font-size: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.btn {
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 1px 4px rgba(59,130,246,0.08);
+  margin-right: 0.25rem;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #2563eb 0%, #7c3aed 100%);
+  box-shadow: 0 2px 8px rgba(59,130,246,0.15);
+  transform: scale(1.05);
+}
+
+.btn-danger {
+  background: linear-gradient(90deg, #f87171 0%, #fbbf24 100%);
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: linear-gradient(90deg, #ef4444 0%, #f59e42 100%);
+  box-shadow: 0 2px 8px rgba(239,68,68,0.15);
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .table-container {
+    padding: 1rem;
+  }
+  .table th, .table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .table th, .table td {
+    padding: 0.5rem 0.25rem;
+    font-size: 0.9rem;
+  }
+  .table-container {
+    padding: 0.5rem;
+  }
+}

@@ -1,0 +1,134 @@
+<div class="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-100 to-purple-50 py-12 px-4">
+  <div class="max-w-6xl mx-auto">
+    <!-- Header Section -->
+    <div class="text-center mb-8 animate-fade-in">
+      <!-- <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl mb-4 shadow-lg">
+        <span class="text-2xl">📋</span>
+      </div> -->
+      <h4 class="text-4xl font-bold text-gray-800 mb-2 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+        Add New Category
+      </h4>
+      <!-- <p class="text-gray-600">Create and manage your categories with ease</p> -->
+    </div>
+
+    <!-- Animated Horizontal Form -->
+    <div class="bg-white/80 backdrop-blur-xl shadow-2xl rounded-3xl p-8 border border-blue-200/50 animate-slide-up">
+      <form class="space-y-8">
+        <!-- Form Fields Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Category Name Field -->
+          <div class="form-group animate-float" style="animation-delay: 0.1s">
+            <label for="categoryName" class="block text-sm font-semibold text-gray-700 mb-2 flex items-center">
+              <span class="mr-2">🏷️</span>
+              Category Name
+            </label>
+            <div class="relative">
+              <input
+                id="categoryName"
+                type="text"
+                formControlName="name"
+                class="w-full px-4 py-3 bg-white/70 border border-blue-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent focus:outline-none text-gray-800 placeholder-gray-500 transition-all duration-300 hover:bg-white/90 shadow-sm form-input"
+                placeholder="Enter category name"
+              />
+              <div class="absolute inset-0 rounded-xl bg-gradient-to-r from-blue-500/5 to-purple-500/5 pointer-events-none"></div>
+            </div>
+          </div>
+
+          <!-- Category Description Field -->
+          <div class="form-group animate-float" style="animation-delay: 0.2s">
+            <label for="categoryDescription" class="block text-sm font-semibold text-gray-700 mb-2 flex items-center">
+              <span class="mr-2">📝</span>
+              Description
+            </label>
+            <div class="relative">
+              <input
+                id="categoryDescription"
+                formControlName="description"
+                type="text"
+                class="w-full px-4 py-3 bg-white/70 border border-blue-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent focus:outline-none text-gray-800 placeholder-gray-500 transition-all duration-300 hover:bg-white/90 shadow-sm form-input"
+                placeholder="Category description"
+              />
+              <div class="absolute inset-0 rounded-xl bg-gradient-to-r from-green-500/5 to-blue-500/5 pointer-events-none"></div>
+            </div>
+          </div>
+
+     
+
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 pt-6 border-t border-gray-200 animate-fade-in" style="animation-delay: 0.5s">
+          <!-- Submit Button -->
+          <button
+            type="submit"
+            class="flex-1 py-4 px-6 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold rounded-xl transition-all duration-300 transform hover:scale-[1.02] hover:shadow-xl shadow-lg relative overflow-hidden group submit-btn"
+          >
+            <span class="relative z-10 flex items-center justify-center">
+              <span class="mr-2">💾</span>
+              Add Category
+            </span>
+            <div class="absolute inset-0 bg-gradient-to-r from-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          </button>
+
+          <!-- Reset Button -->
+          <!-- <button
+            type="reset"
+            class="flex-1 py-4 px-6 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold rounded-xl transition-all duration-300 transform hover:scale-[1.02] shadow-lg hover:shadow-xl border border-gray-300 reset-btn"
+          >
+            <span class="flex items-center justify-center">
+              <span class="mr-2">🔄</span>
+              Reset Form
+            </span>
+          </button> -->
+
+          <!-- Cancel Button -->
+          <!-- <button
+            type="button"
+            class="flex-1 py-4 px-6 bg-red-100 hover:bg-red-200 text-red-700 font-bold rounded-xl transition-all duration-300 transform hover:scale-[1.02] shadow-lg hover:shadow-xl border border-red-300 cancel-btn"
+          >
+            <span class="flex items-center justify-center">
+              <span class="mr-2">❌</span>
+              Cancel
+            </span>
+          </button> -->
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="mt-6 animate-fade-in" style="animation-delay: 0.6s">
+          <div class="flex items-center justify-between text-sm text-gray-600 mb-2">
+            <span>Form Progress</span>
+            <span id="progress-text">0% Complete</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-2 overflow-hidden">
+            <div id="progress-bar" class="bg-gradient-to-r from-blue-500 to-purple-500 h-2 rounded-full transition-all duration-500 w-0"></div>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Additional Info Cards -->
+    <!-- <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+      <div class="bg-white/60 backdrop-blur-md rounded-2xl p-6 border border-blue-100 animate-slide-up" style="animation-delay: 0.7s">
+        <div class="text-3xl mb-3">💡</div>
+        <h3 class="font-semibold text-gray-800 mb-2">Quick Tips</h3>
+        <p class="text-gray-600 text-sm">Use descriptive names and set appropriate priority levels for better organization.</p>
+      </div>
+      
+      <div class="bg-white/60 backdrop-blur-md rounded-2xl p-6 border border-blue-100 animate-slide-up" style="animation-delay: 0.8s">
+        <div class="text-3xl mb-3">⚡</div>
+        <h3 class="font-semibold text-gray-800 mb-2">Fast Entry</h3>
+        <p class="text-gray-600 text-sm">All fields are optimized for quick data entry with smart validation.</p>
+      </div>
+      
+      <div class="bg-white/60 backdrop-blur-md rounded-2xl p-6 border border-blue-100 animate-slide-up" style="animation-delay: 0.9s">
+        <div class="text-3xl mb-3">🎯</div>
+        <h3 class="font-semibold text-gray-800 mb-2">Smart Organization</h3>
+        <p class="text-gray-600 text-sm">Categories help you organize and find your content efficiently.</p>
+      </div>
+    </div> -->
+  </div>
+</div>
+
+
+

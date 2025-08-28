@@ -1,0 +1,21 @@
+
+<!-- <div class="min-h-screen bg-gray-100 flex">
+<app-sidebar></app-sidebar>
+<div class="flex-1 flex flex-col">
+<app-header></app-header>
+<router-outlet />
+ </div>
+</div> -->
+
+<div class="min-h-screen bg-gray-100 flex" *ngIf="!hideLayout">
+  <app-sidebar></app-sidebar>
+  <div class="flex-1 flex flex-col">
+    <app-header></app-header>
+    <router-outlet></router-outlet>
+  </div>
+</div>
+
+<!-- For full page routes like register -->
+<div *ngIf="hideLayout">
+  <router-outlet></router-outlet>
+</div>
